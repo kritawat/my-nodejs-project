@@ -1,0 +1,72 @@
+/* พื้นหลังธีมอวกาศ */
+
+body {
+    font-family: "Prompt", sans-serif;
+    text-align: center;
+    padding: 40px;
+    background: radial-gradient(circle at top, #1a237e, #0d0d22 70%);
+    color: #f0f4ff;
+    min-height: 100vh;
+}
+
+
+/* ใส่เอฟเฟกต์ดาวแบบจาง ๆ */
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+
+/* หัวข้อ */
+
+h1 {
+    color: #7aa7ff;
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px rgba(122, 167, 255, 0.6);
+}
+
+
+/* ปุ่มลุคไซไฟ */
+
+button {
+    background: linear-gradient(135deg, #4c6fff, #7a5cff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 0 12px rgba(122, 167, 255, 0.6);
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #5e7dff, #8b6aff);
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 0 18px rgba(140, 180, 255, 0.8);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+
+/* ข้อความ Error */
+
+.error {
+    color: #ff6b81;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 1rem;
+    text-shadow: 0 0 6px rgba(255, 107, 129, 0.6);
+}

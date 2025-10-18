@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ISS Current Location</title>
+  <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body>
+  <h1>ISS Current Location</h1>
+
+  <% if (typeof error !== 'undefined') { %>
+    <p class="error"><%= error %></p>
+  <% } else { %>
+    <p><strong>เวลาอัปเดต:</strong> <%= timestamp %></p>
+    <p><strong>Latitude:</strong> <%= latitude %></p>
+    <p><strong>Longitude:</strong> <%= longitude %></p>
+
+    <h2>ISS Map Location</h2>
+    <iframe
+      width="600"
+      height="450"
+      style="border:0"
+      loading="lazy"
+      allowfullscreen
+      referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=<%= latitude %>,<%= longitude %>&z=3&output=embed">
+    </iframe>
+
+    <form method="get" action="/">
+      <button type="submit">Refresh Location</button>
+    </form>
+  <% } %>
+</body>
+</html>
